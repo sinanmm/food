@@ -1,0 +1,157 @@
+[
+  {
+    "id": "1",
+    "name": "Organic Almonds",
+    "description": "Premium quality, raw organic almonds. Perfect for snacking, baking, or making almond milk. Sourced directly from sustainable farms.",
+    "price": 12.99,
+    "category": "Organic products",
+    "rating": 4.8,
+    "reviews": 124,
+    "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["100% Organic Almonds"],
+    "nutrition": {
+      "calories": "160 kcal",
+      "fat": "14g",
+      "protein": "6g",
+      "carbs": "6g"
+    },
+    "isFeatured": true,
+    "isOffer": false
+  },
+  {
+    "id": "2",
+    "name": "Spicy Potato Chips",
+    "description": "Crunchy potato chips coated with a fiery blend of secret spices. Warning: Highly addictive!",
+    "price": 3.49,
+    "category": "Snacks",
+    "rating": 4.5,
+    "reviews": 89,
+    "image": "https://images.unsplash.com/photo-1566478989037-e92383ceef15?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["Potatoes", "Sunflower Oil", "Chili Powder", "Salt", "Garlic Powder"],
+    "nutrition": {
+      "calories": "150 kcal",
+      "fat": "9g",
+      "protein": "2g",
+      "carbs": "15g"
+    },
+    "isFeatured": true,
+    "isOffer": true,
+    "discountPrice": 2.99
+  },
+  {
+    "id": "3",
+    "name": "Kashmiri Saffron",
+    "description": "Pure, premium grade saffron threads. Adds a rich aroma, vibrant color, and exquisite flavor to your dishes.",
+    "price": 24.99,
+    "category": "Spices",
+    "rating": 4.9,
+    "reviews": 56,
+    "image": "https://images.unsplash.com/photo-1606859191214-25806e8e2423?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["100% Pure Saffron Threads"],
+    "nutrition": {
+      "calories": "2 kcal",
+      "fat": "0g",
+      "protein": "0g",
+      "carbs": "0.5g"
+    },
+    "isFeatured": false,
+    "isOffer": false
+  },
+  {
+    "id": "4",
+    "name": "Artisan Dark Chocolate",
+    "description": "70% cocoa dark chocolate bar with sea salt and caramel notes. Crafted by master chocolatiers.",
+    "price": 5.99,
+    "category": "Sweets",
+    "rating": 4.7,
+    "reviews": 210,
+    "image": "https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["Cocoa Mass", "Sugar", "Cocoa Butter", "Sea Salt", "Soy Lecithin"],
+    "nutrition": {
+      "calories": "210 kcal",
+      "fat": "13g",
+      "protein": "2g",
+      "carbs": "18g"
+    },
+    "isFeatured": true,
+    "isOffer": false
+  },
+  {
+    "id": "5",
+    "name": "Matcha Green Tea Powder",
+    "description": "Ceremonial grade matcha powder from Japan. Perfect for lattes, smoothies, and traditional tea ceremonies.",
+    "price": 18.50,
+    "category": "Beverages",
+    "rating": 4.6,
+    "reviews": 145,
+    "image": "https://images.unsplash.com/photo-1582787034173-8a3fc0eb2244?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["100% Organic Matcha Green Tea"],
+    "nutrition": {
+      "calories": "5 kcal",
+      "fat": "0g",
+      "protein": "1g",
+      "carbs": "1g"
+    },
+    "isFeatured": false,
+    "isOffer": true,
+    "discountPrice": 15.99
+  },
+  {
+    "id": "6",
+    "name": "Frozen Berry Mix",
+    "description": "A delicious blend of strawberries, blueberries, raspberries, and blackberries. Flash-frozen to lock in freshness.",
+    "price": 8.99,
+    "category": "Frozen foods",
+    "rating": 4.4,
+    "reviews": 78,
+    "image": "https://images.unsplash.com/photo-1580913428735-bd3c269d6a82?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["Strawberries", "Blueberries", "Raspberries", "Blackberries"],
+    "nutrition": {
+      "calories": "60 kcal",
+      "fat": "0g",
+      "protein": "1g",
+      "carbs": "14g"
+    },
+    "isFeatured": false,
+    "isOffer": false
+  },
+  {
+    "id": "7",
+    "name": "Himalayan Pink Salt",
+    "description": "Pure, unrefined pink salt harvested from the foothills of the Himalayas. Rich in trace minerals.",
+    "price": 6.49,
+    "category": "Spices",
+    "rating": 4.8,
+    "reviews": 312,
+    "image": "https://images.unsplash.com/photo-1621245053154-15f1638e5cb1?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["100% Himalayan Pink Salt"],
+    "nutrition": {
+      "calories": "0 kcal",
+      "fat": "0g",
+      "protein": "0g",
+      "carbs": "0g"
+    },
+    "isFeatured": true,
+    "isOffer": false
+  },
+  {
+    "id": "8",
+    "name": "Cold-Pressed Olive Oil",
+    "description": "Extra virgin olive oil cold-pressed from hand-picked olives. Ideal for salads and light cooking.",
+    "price": 14.99,
+    "category": "Organic products",
+    "rating": 4.9,
+    "reviews": 420,
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "ingredients": ["100% Extra Virgin Olive Oil"],
+    "nutrition": {
+      "calories": "120 kcal",
+      "fat": "14g",
+      "protein": "0g",
+      "carbs": "0g"
+    },
+    "isFeatured": true,
+    "isOffer": true,
+    "discountPrice": 12.99
+  }
+]
